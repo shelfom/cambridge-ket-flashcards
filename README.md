@@ -37,7 +37,7 @@ pnpm dev
 | [IELTS Writing West](https://github.com/shelfom/ielts-writing-west) | Four AI coaches from *Journey to the West* diagnose your essay and guide your rewrite, one criterion at a time. | [Site](https://writing.turtlebayedu.com/) |
 | [AWL 570 Flashcards](https://github.com/shelfom/awl-570-flashcards) | All 570 headwords of the Academic Word List — the vocabulary of IELTS, TOEFL and university reading. | [Site](https://tools.turtlebayedu.com/awl-570-flashcards/) · [Mirror](https://shelfom.github.io/awl-570-flashcards/) |
 | [Cambridge PET Flashcards](https://github.com/shelfom/cambridge-pet-flashcards) | The B1 Preliminary words that KET doesn't cover, each with a picture, a voice and a simple example. | [Site](https://tools.turtlebayedu.com/cambridge-pet-flashcards/) · [Mirror](https://shelfom.github.io/cambridge-pet-flashcards/) |
-| [Cambridge FCE Flashcards](https://github.com/shelfom/cambridge-fce-flashcards) | The B2 First words beyond KET and PET, unit by unit, with pictures and a British voice. | [Site](https://tools.turtlebayedu.com/cambridge-fce-flashcards/) · [Mirror](https://shelfom.github.io/cambridge-fce-flashcards/) |
+| [Cambridge FCE Flashcards](https://github.com/shelfom/cambridge-fce-flashcards) | Every B2 word in Cambridge's English Vocabulary Profile that KET and PET don't cover, A to Z, with pictures and a British voice. | [Site](https://tools.turtlebayedu.com/cambridge-fce-flashcards/) · [Mirror](https://shelfom.github.io/cambridge-fce-flashcards/) |
 
 Browse them all on one page: **https://shelfom.github.io/free-english-learning-tools/**
 
